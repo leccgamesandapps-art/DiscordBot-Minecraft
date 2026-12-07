@@ -1,17 +1,30 @@
 {
-  "name": "workspace",
+  "name": "discordbot-minecraft",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Discord bot for Minecraft Bedrock account linking with a REST backend.",
+  "main": "bot.js",
   "scripts": {
-    "start": "node bot.js"
+    "start": "node bot.js",
+    "start:backend": "node backend/src/server.js",
+    "test": "node --test backend/test/link.test.js backend/test/role.test.js",
+    "package:addon": "node scripts/package-addon.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "discord",
+    "minecraft",
+    "bedrock",
+    "account-linking"
+  ],
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "better-sqlite3": "^11.10.0",
     "discord.js": "^14.28.1",
-    "dotenv": "^18.0.10"
+    "dotenv": "^16.0.10",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "archiver": "^8.0.0"
   }
 }

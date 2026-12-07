@@ -1,2 +1,11 @@
 .env
 node_modules/
+
+# local database files
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# logs
+*.log
