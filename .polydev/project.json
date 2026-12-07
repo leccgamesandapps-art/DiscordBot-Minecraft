@@ -1,0 +1,9 @@
+{
+  "name": "MINECRAFT",
+  "templateId": "bot_discord",
+  "agent": {
+    "profile": "light",
+    "planApproval": true,
+    "askUser": true
+  }
+}
